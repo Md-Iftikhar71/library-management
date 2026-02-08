@@ -1,0 +1,10 @@
+/* PageVault App Container Styles */
+
+.app-container {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+}
+
+.main-content {
+  background-color: var(--bg-color);
+}
